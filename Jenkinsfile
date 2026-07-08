@@ -19,7 +19,7 @@ pipeline {
 
         stage('Run Python Program') {
             steps {
-                sh 'python3 app.py'
+                sh 'python3 code.py'
             }
         }
 
